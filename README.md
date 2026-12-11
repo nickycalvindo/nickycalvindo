@@ -1,11 +1,11 @@
 ### Nicky Calvindo
 
-Web and systems developer based in Indonesia (UTC+7). I build PHP and JavaScript web applications, relational database systems, and gameplay architecture in Luau. Currently open to remote contract work, bug fixes, and open-source contributions.
+Software developer based in Indonesia (UTC+7). I build web applications, relational database systems, and gameplay architecture in Luau. Open to remote contract work, bug fixes, and open-source contributions.
 
 #### What I Work With
-* **Web & Backend:** PHP, CodeIgniter, WordPress, MySQL, MariaDB, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap
-* **Systems & Testing:** Luau, Lune (automated testing), static code auditing
-* **Data & Tooling:** Python (Pandas, Scikit-Learn), Git, GitHub, Laragon, XAMPP
+* **Web & Backend:** PHP, CodeIgniter, WordPress, JavaScript, TypeScript, MySQL, MariaDB, HTML5, CSS3, Tailwind CSS, Bootstrap
+* **Infrastructure & Tooling:** Linux (Ubuntu/WSL), Docker, VPS Deployment, Git, GitHub
+* **Systems & Data:** Luau, Lune (automated testing), static code auditing, Python (Pandas, Scikit-Learn)
 
 #### Selected Projects
 
@@ -22,7 +22,7 @@ A machine learning study in Python using Pandas and Scikit-Learn. Compared Rando
 An open-world Roblox game written in Luau spanning seven islands with creature mechanics, economy loops, and boss encounters. To keep mobile memory usage stable, I moved heavy asset groups into ServerStorage and built an on-demand stripped preview loader, reducing replicated client instances from 69,399 down to 9,189. Core mechanics and economy behavior are verified with automated Lune test suites and static auditing checks.
 
 #### Current Focus
-Wrapping up core gameplay systems and performance testing for WILDNEST while preparing clean public web repositories and contributing to open-source issues.
+Building public full-stack web repositories with TypeScript, Next.js, PostgreSQL, and Docker while wrapping up core systems for WILDNEST and contributing to open-source issues.
 
 #### Contact
 * Email: nickycalvindo1@gmail.com
